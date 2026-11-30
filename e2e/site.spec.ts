@@ -65,6 +65,9 @@ test('FarmWork case study names FVI and links the product', async ({ page }) => 
   await expect(page.getByRole('columnheader', { name: 'Before' })).toBeVisible()
   await expect(page.getByRole('columnheader', { name: 'After' })).toBeVisible()
   await expect(page.getByRole('link', { name: 'FarmWork on froveg.ca' })).toBeVisible()
+  await expect(page.getByRole('main')).toContainText(
+    'focus on better management of our business, instead of spending so much time on tedious tasks',
+  )
 })
 
 test('unnamed roofing study has no company name', async ({ page }) => {

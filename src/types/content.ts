@@ -102,6 +102,12 @@ export interface CaseStudyBuiltBlock {
   items: string[]
 }
 
+export interface TestimonialContent {
+  paragraphs: string[]
+  attribution: string
+  role?: string
+}
+
 export interface CaseStudyPageContent {
   slug: string
   title: string
@@ -115,6 +121,7 @@ export interface CaseStudyPageContent {
   built: CaseStudyBuiltBlock[]
   changedRows?: BeforeAfterRow[]
   closer: string
+  testimonial?: TestimonialContent
   externalProduct?: { label: string; href: string }
   screens?: MediaImage[]
 }

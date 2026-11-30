@@ -1,4 +1,10 @@
-import type { CaseStudyCardContent, CaseStudyPageContent, CtaContent, HeroContent } from '@/types/content'
+import type {
+  CaseStudyCardContent,
+  CaseStudyPageContent,
+  CtaContent,
+  HeroContent,
+  TestimonialContent,
+} from '@/types/content'
 import {
   farmbridgeContracts,
   farmbridgeOffice,
@@ -59,6 +65,16 @@ export const caseStudyCards = [
       'Build a platform to connect the time clock software and the ERP payroll system, with an in-between review step for custom benefits and allowances. Enable employees to request benefits and allowances through the product, and provide a report to the office for review.',
   },
 ] as const satisfies readonly CaseStudyCardContent[]
+
+/** Shared FVI endorsement for FarmWork and FarmBridge case studies and the index. */
+export const fviTestimonial = {
+  paragraphs: [
+    'The team at Rempel Automation has worked so hard to create our company’s programming infrastructure from scratch. Dan has created multiple programs for us to streamline time keeping, payroll, inbound and outbound products, and constructing our traceability system. FarmBridge has allowed us to focus on better management of our business, instead of spending so much time on tedious tasks. The program is very intuitive, every one of our employees are capable of using the program easily regardless of technological skills.',
+    'Dan and James are very efficient workers; their projects get finished in a timely manner and they work hard to ensure a smooth implementation. Their customer service is top notch with quick response times and helpful directions. I would recommend Rempel Automation to anyone looking to develop or expand their company’s programs.',
+  ],
+  attribution: 'John Wall',
+  role: 'Froese Vegetables Inc.',
+} satisfies TestimonialContent
 
 export const farmWorkStudy = {
   slug: 'farmwork',
@@ -123,6 +139,7 @@ export const farmWorkStudy = {
   ],
   closer:
     'The office still owns the pay period and the Sage payment step. The floor still owns the clock and the count. They finally share the same numbers.',
+  testimonial: fviTestimonial,
   externalProduct: { label: 'FarmWork on froveg.ca', href: 'https://froveg.ca/farmwork.html' },
   screens: [farmworkIpadFlat, farmworkArtboard25, farmworkArtboard14],
 } satisfies CaseStudyPageContent
@@ -184,6 +201,7 @@ export const farmBridgeStudy = {
   ],
   closer:
     'Operators still drive forklifts. The office still settles growers and customers. They now automatically share the same record of truth, and many processes are automated.',
+  testimonial: fviTestimonial,
   externalProduct: { label: 'FarmBridge on froveg.ca', href: 'https://froveg.ca/farmbridge.html' },
   screens: [farmbridgeOffice, farmbridgeReceivingReport, farmbridgeContracts],
 } satisfies CaseStudyPageContent

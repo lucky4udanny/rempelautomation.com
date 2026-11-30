@@ -40,7 +40,8 @@ Create missing names here. Do not invent aliases (`MainHero`, `BigCta`, `NavBar2
 | `ContactForm` | Name, company name, email, what you want to improve; posts to the function |
 | `FaqList` | Optional Q&A |
 | `BeforeAfterTable` | Honest before/after rows for live case studies |
-| `CaseStudyDetail` | Case-study body: operation, problem, solution, optional table, screens |
+| `CaseStudyDetail` | Case-study body: operation, problem, solution, optional table, optional quote, screens |
+| `QuoteBand` | Customer testimonial blockquote with attribution |
 | `MediaBand` | One operations photo |
 | `ProseSection` | Prose page copy with optional headed sections (privacy policy) |
 

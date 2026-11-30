@@ -6,6 +6,7 @@ import AppSection from '@/components/primitives/AppSection.vue'
 import LinkedProse from '@/components/primitives/LinkedProse.vue'
 import BeforeAfterTable from '@/components/sections/BeforeAfterTable.vue'
 import MediaSlider from '@/components/sections/MediaSlider.vue'
+import QuoteBand from '@/components/sections/QuoteBand.vue'
 import type { CaseStudyPageContent } from '@/types/content'
 
 interface Props {
@@ -76,6 +77,8 @@ defineProps<Props>()
       <p class="mt-8 leading-7 text-ink"><LinkedProse :text="study.closer" /></p>
     </AppContainer>
   </AppSection>
+
+  <QuoteBand v-if="study.testimonial" :content="study.testimonial" />
 
   <MediaSlider
     v-if="study.screens?.length"
